@@ -318,6 +318,14 @@ function setNightOrder(night)
                         table.insert(order, {char = 'Bogman Info', color = v2.color})
                     elseif v2.char == 'Inquisitor' and night == 'other' then
                         table.insert(order, {char = 'Inquisitor Info', color = v2.color})
+                    elseif v2.char == 'Summoner' and night == 'first' then
+                        table.insert(order, {char = 'Summoner Info', color = v2.color})
+                    elseif v2.char == 'Yaggababble' and night == 'first' then
+                        table.insert(order, {char = 'Yaggababble Info', color = v2.color})
+                    elseif v2.char == 'Kazali' and night == 'first' then
+                        table.insert(order, {char = 'Kazali Info', color = v2.color})
+                    elseif v2.char == 'Lord of Typhon' and night == 'first' then
+                        table.insert(order, {char = 'Lord of Typhon Info', color = v2.color})
                     elseif CHARACTERS[v2.char].Response == true then
                         table.insert(order, v2)
                         table.insert(order, {char = v2.char .. '2', color = v2.color})

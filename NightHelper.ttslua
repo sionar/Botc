@@ -530,6 +530,8 @@ function alive(clickedObject, playerColor, i)
         table.insert(order, 1, {char = 'Evil Info', color = 'White'})
     elseif not living[i].alive then
         removeCharFromOrder(living[i].char, living[i].color)
+    elseif living[i].alive and (entry.char == 'Ravenkeeper' or entry.char == 'Sage' or entry.char == 'Barber' or entry.char == 'Hatter' or entry.char == 'Banshee' or entry.char == 'Cartographer') then
+        removeCharFromOrder(living[i].char, living[i].color)
     elseif living[i].alive then
         addCharToOrder(living[i].char, living[i].color)
     end

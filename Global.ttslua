@@ -7,9 +7,9 @@ UI code borrowed from Lost Savage and SilentxDream
 
 ------------------Constants
 MOD_NAME = 'Blood on the Clocktower'
-VERSION = '21.0.0'
+VERSION = '20.10.10'
 LANGUAGE = 'ENG'
-DEBUG = true
+DEBUG = false
 START_MESSAGE = 'Blood on the Clocktower\n Version [00FF00]'  .. VERSION .. '[-]\n\n' ..
 [[
 [89C381]Player chat commands:[-]
@@ -58,17 +58,17 @@ STORYTELLER_MESSAGE =
 
 TABLE_OFFSET = 0
 STORYTELLER_TABLE_DIST = 129
-COLORS = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum'}
-COLORS_SEATABLE = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum', 'Black'}
-COLORS_EX = {'Lavender', 'Coral', 'Maroon', 'Silver'}
-COLORS_ALL = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum', 'Lavender', 'Coral', 'Maroon', 'Silver'}
-COLORS_TYPE = {White = true, Brown = true, Red = true, Orange = true, Yellow = true, Green = true, Teal = true, Blue = true, Purple = true, Pink = true, Navy = true, Pine = true, Mint = true, Tan = true, Sky = true, Plum = true, Lavender = false, Coral = false, Maroon = false, Silver = false}
-COLORS_BBC = {White = '[FFFFFF]', Brown = '[703A16]', Red = '[DA1917]', Orange = '[F3631C]', Yellow = '[E6E42B]', Green = '[30B22A]', Teal = '[20B09A]', Blue = '[1E87FF]', Purple = '[9F1FEF]', Pink = '[F46FCD]', Navy = '[1F3A8B]', Pine = '[036F4F]', Mint = '[B4FDC0]', Tan = '[CDAB80]', Sky = '[4BD2FF]', Plum = '[995380]', Lavender = '[967BB6]', Coral = '[E29A8A]', Maroon = '[800000]', Silver = '[BEBEBE]', Black = '[3F3F3F]', Grey = '[AAAAAA]'}
+COLORS = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink'}
+COLORS_SEATABLE = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Black'}
+COLORS_EX = {'Magenta', 'Lavender', 'Navy', 'Cyan', 'Mint', 'Lime', 'Peach', 'Coral', 'Maroon', 'Silver'}
+COLORS_ALL = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Magenta', 'Lavender', 'Navy', 'Cyan', 'Mint', 'Lime', 'Peach', 'Coral', 'Maroon', 'Silver'}
+COLORS_TYPE = {White = true, Brown = true, Red = true, Orange = true, Yellow = true, Green = true, Teal = true, Blue = true, Purple = true, Pink = true, Magenta = false, Lavender = false, Navy = false, Cyan = false, Mint = false, Lime = false, Peach = false, Coral = false, Maroon = false, Silver = false}
+COLORS_BBC = {White = '[FFFFFF]', Brown = '[703A16]', Red = '[DA1917]', Orange = '[F3631C]', Yellow = '[E6E42B]', Green = '[30B22A]', Teal = '[20B09A]', Blue = '[1E87FF]', Purple = '[9F1FEF]', Pink = '[F46FCD]', Magenta = '[FF007F]', Lavender = '[967BB6]', Navy = '[616BD4]', Cyan = '[49D5FD]', Mint = '[89C381]', Lime = '[B8F161]', Peach = '[F1D4A2]', Coral = '[E29A8A]', Maroon = '[800000]', Silver = '[BEBEBE]', Black = '[3F3F3F]', Grey = '[AAAAAA]'}
 COLORS_BBC_ROLE_TYPE = {Townsfolk = '[1E87FF]', Outsider = '[20B09A]', Minion = '[F3631C]', Demon = '[DA1917]', Traveler = '[30B22A]'}
-COLORS_RGB = {White = {1,1,1}, Brown = {113/255,59/255,23/255}, Red = {219/255,26/255,24/255}, Orange = {244/255,100/255,29/255}, Yellow = {231/255,229/255,44/255}, Green = {49/255,179/255,43/255}, Teal = {33/255,177/255,155/255}, Blue = {31/255,136/255,255/255}, Purple = {160/255,32/255,240/255}, Pink = {245/255,112/255,206/255}, Navy = {31/255,58/255,139/255}, Pine = {3/255, 111/255, 79/255}, Mint = {180/255, 253/255, 192/255}, Tan = {205/255, 171/255, 128/255}, Sky = {75/255, 210/255, 255/255}, Plum = {153/255, 83/255, 128/255}, Lavender = {150/255,123/255,182/255}, Coral = {226/255,154/255,138/255}, Maroon = {128/255,0,0}, Silver = {190/255,190/255,190/255}}
-FAKE_ZONE_RGB = {Lavender = {150/255,123/255,182/255,0.16}, Coral = {226/255,154/255,138/255,0.16}, Maroon = {128/255,0,0,0.16}, Silver = {190/255,190/255,190/255,0.16}}
-COLORS_UI = {Lavender = "#967BB640|#967BB6FF|#967BB680|#967BB680", Coral = "#E29A8A40|#E29A8AFF|#E29A8A80|#E29A8A80", Maroon = "#80000040|#800000FF|#80000080|#80000080", Silver = "#BEBEBE40|#BEBEBEFF|#BEBEBE80|#BEBEBE80"}
-COLORS_ORDER = {White = 1, Brown = 2, Red = 3, Orange = 4, Yellow = 5, Green = 6, Teal = 7, Blue = 8, Purple = 9, Pink = 10, Navy = 11, Pine = 12, Mint = 13, Tan = 14, Sky = 15, Plum = 16, Lavender = 17, Coral = 18, Maroon = 19, Silver = 20}
+COLORS_RGB = {White = {1,1,1}, Brown = {113/255,59/255,23/255}, Red = {219/255,26/255,24/255}, Orange = {244/255,100/255,29/255}, Yellow = {231/255,229/255,44/255}, Green = {49/255,179/255,43/255}, Teal = {33/255,177/255,155/255}, Blue = {31/255,136/255,255/255}, Purple = {160/255,32/255,240/255}, Pink = {245/255,112/255,206/255}, Magenta = {255/255,0/255,127/255}, Lavender = {150/255,123/255,182/255}, Navy = {99/255,109/255,212/255}, Cyan = {73/255,213/255,253/255}, Mint = {137/255,195/255,129/255}, Lime = {184/255,241/255,97/255}, Peach = {241/255,212/255,162/255}, Coral = {226/255,154/255,138/255}, Maroon = {128/255,0,0}, Silver = {190/255,190/255,190/255},}
+FAKE_ZONE_RGB = {Magenta = {255/255,0/255,127/255,0.16}, Lavender = {150/255,123/255,182/255,0.16}, Navy = {0/255,0/255,128/255,0.16}, Cyan = {73/255,213/255,253/255,0.16}, Mint = {137/255,195/255,129/255,0.16}, Lime = {184/255,241/255,97/255,0.16}, Peach = {241/255,212/255,162/255,0.16}, Coral = {226/255,154/255,138/255,0.16}, Maroon = {128/255,0,0,0.16}, Silver = {190/255,190/255,190/255,0.16},}
+COLORS_UI = {Magenta = "#FF007F40|#FF007FFF|#FF007F80|#FF007F80", Lavender = "#967BB640|#967BB6FF|#967BB680|#967BB680", Navy = "#00008040|#000080FF|#00008080|#00008080", Cyan = "#49D5FD40|#49D5FDFF|#49D5FD80|#49D5FD80", Mint = "#89C38140|#89C381FF|#89C38180|#89C38180", Lime = "#B8F16140|#B8F161FF|#B8F16180|#B8F16180", Peach = "#F1D4A240|#F1D4A2FF|#F1D4A280|#F1D4A280", Coral = "#E29A8A40|#E29A8AFF|#E29A8A80|#E29A8A80", Maroon = "#80000040|#800000FF|#80000080|#80000080", Silver = "#BEBEBE40|#BEBEBEFF|#BEBEBE80|#BEBEBE80"}
+COLORS_ORDER = {White = 1, Brown = 2, Red = 3, Orange = 4, Yellow = 5, Green = 6, Teal = 7, Blue = 8, Purple = 9, Pink = 10, Magenta = 11, Lavender = 12, Navy = 13, Cyan = 14, Mint = 15, Lime = 16, Peach = 17, Coral = 18, Maroon = 19, Silver = 20}
 VOTEHAND_SHOW_SCALE = {3,1,3}
 VOTEHAND_HIDE_SCALE = {0.01,0.01,0.01}
 BG_POS = {188, 141, -395}
@@ -78,7 +78,7 @@ BG_POS = {188, 141, -395}
 
 ------------------Variables
 objects = {}
-tableSize = 16
+tableSize = 10
 firstLoad = true
 storytellerMode = false
 options = {
@@ -108,12 +108,12 @@ currVotes = 0
 currPlayers = 0
 currMostVotes = 0
 colors = {}
-usedColors = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum', 'Lavender', 'Coral', 'Maroon', 'Silver'}
+usedColors = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Magenta', 'Lavender', 'Navy', 'Cyan', 'Mint', 'Lime', 'Peach', 'Coral', 'Maroon', 'Silver'}
 unusedColors = {}
-for i = 1,16 do
+for i = 1,10 do
     unusedColors[COLORS_ALL[i]] = false
 end
-for i = 17,20 do
+for i = 11,20 do
     unusedColors[COLORS_ALL[i]] = true
 end
 removedColors = {}
@@ -210,7 +210,7 @@ function onLoad(saveString)
     setupObjects()
     createFlipButtons()
 
-    Turns.order = {'Black', 'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum'}
+    Turns.order = {'Black', 'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink'}
     updateTokenStatus()
     refreshUI()
     showExtensionUI()
@@ -581,10 +581,10 @@ function handleLifeUI()
     for i=1,20 do
         zoneObj = objects.zones[COLORS_ALL[i]]
         if lifeTokens[COLORS_ALL[i]].object ~= nil and (players[COLORS_ALL[i]] ~= nil or storytellerMode) then
-            if started and i <= 16 and zoneObj ~= nil then
+            if started and i <= 10 and zoneObj ~= nil then
                 zoneObj.setValue(COLORS_ALL[i])
             end
-            if started and i > 16 and zoneObj ~= nil then
+            if started and i > 10 and zoneObj ~= nil then
                 zoneObj.setColorTint(FAKE_ZONE_RGB[COLORS_ALL[i]])
             end
             numPlayers = numPlayers + 1
@@ -607,10 +607,10 @@ function handleLifeUI()
                 currentNumTrav = currentNumTrav + 1
             end
         else
-            if started and i <= 16 and zoneObj ~= nil and #allPlayers > 1 then
+            if started and i <= 10 and zoneObj ~= nil and #allPlayers > 1 then
                 zoneObj.setValue('Black')
             end
-            if started and i > 16 and zoneObj ~= nil and #allPlayers > 1 then
+            if started and i > 10 and zoneObj ~= nil and #allPlayers > 1 then
                 zoneObj.setColorTint({0.3,0.3,0.3,0.25})
             end
             numberOfSkipped = numberOfSkipped +1
@@ -2864,7 +2864,7 @@ function updateSitUI()
             table.insert(greyColors, color)
         end
     end
-    local id = #greyColors + 16
+    local id = #greyColors + 10
     local delayFrames = 300
     for i,color in ipairs(greyColors) do
         if playersEx[color] == nil then

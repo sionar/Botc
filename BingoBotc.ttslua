@@ -5,7 +5,7 @@ Made by Sionar
 
 
 ------------------Constants
-VERSION = '1.4.6'
+VERSION = '1.4.7'
 NAME = 'BotC Bingo'
 START_ROT = {0,180,0}
 X_POS = {}
@@ -18,7 +18,7 @@ for i = 1,5 do
     Z_POS[i] = POS_START + (i-1) * POS_INC
 end
 SCALE = {1.93,1,1.93}
-COLORS = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink'}
+COLORS = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum'}
 COORD =
 {
     White = {pos = {-35.61, -0.15, -44.95}, rot = {0, 225, 0}},
@@ -219,7 +219,7 @@ function relocateBoard()
     end
 end
 
-for k = 1,10 do
+for k = 1,16 do
     _G['giveBoard' .. k] = function(obj, col)
         giveBoard(obj, col, k)
     end

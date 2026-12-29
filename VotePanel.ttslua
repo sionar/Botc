@@ -10,7 +10,7 @@ Made by Sionar
 VERSION = '2.0.0'
 DISTANCE = 3
 RADIUS = 40
-COLORS_ALL = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Magenta', 'Lavender', 'Navy', 'Cyan', 'Mint', 'Lime', 'Peach', 'Coral', 'Maroon', 'Silver'}
+COLORS_ALL = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum', 'Lavender', 'Coral', 'Maroon', 'Silver'}
 
 
 ------------------Functions

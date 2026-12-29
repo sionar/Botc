@@ -5,8 +5,8 @@ Made by Sionar
 
 
 ------------------Constants
-VERSION = '1.2.6'
-COLOR_TABLE = {'White', 'Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Purple', 'Pink', 'Teal', 'Brown'}
+VERSION = '1.2.7'
+COLOR_TABLE = {'White', 'Brown', 'Red', 'Orange', 'Yellow', 'Green', 'Teal', 'Blue', 'Purple', 'Pink', 'Navy', 'Pine', 'Mint', 'Tan', 'Sky', 'Plum'}
 ROW_S = -1
 ROW_W = 0.25
 BUTTON_SIZE = 400

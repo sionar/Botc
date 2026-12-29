@@ -16,7 +16,7 @@ BUTTON_FONT_COLOR = {1,1,1}
 
 ------------------Variables
 objects = {}
-tableSize = 10
+tableSize = 15
 backgroundDeleted = false
 maxSeats = 20
 
@@ -81,7 +81,7 @@ function setTableSize(clickedObject, playerColor, value, stillEditing)
 
         tableSize = tonumber(value)
         if tableSize == nil then
-            tableSize = 10
+            tableSize = 15
         end
         if tableSize < 5 then
             tableSize = 5

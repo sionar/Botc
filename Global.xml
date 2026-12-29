@@ -20,7 +20,7 @@
         width="250"
         rectAlignment="LowerCenter"
         offsetXY="125 7"
-        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
         />
     <TableLayout class="blackWhisperTableLayout"
         height="100"
@@ -166,7 +166,7 @@
 	offsetXY="0 -75"
 	childAlignment="MiddleCenter"
 	spacing="5"
-	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     active="false"
 	>
 	<Button
@@ -194,7 +194,7 @@
 	height="200"
     width="425"
     rectAlignment="UpperCenter"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     offsetXY="0 -213"
     active="false"
 	>
@@ -284,36 +284,20 @@
         </Cell>
     </Row>
     <Row>
-        <Cell class= "selectCell" id="selectMagenta" active="false">
-            <Button
-                class="colorSelect"
-                id="colorSelectMagenta"
-                text="Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-            ></Button>
-        </Cell>
-        <Cell class= "selectCell" id="selectLavender" active="false">
-            <Button
-                class="colorSelect"
-                id="colorSelectLavender"
-                text="Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-            ></Button>
-        </Cell>
         <Cell class= "selectCell" id="selectNavy" active="false">
             <Button
                 class="colorSelect"
                 id="colorSelectNavy"
                 text="Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
+                colors="#1F3A8B80|#1F3A8BFF|#1F3A8B80|#1F3A8B80"
             ></Button>
         </Cell>
-        <Cell class= "selectCell" id="selectCyan" active="false">
+        <Cell class= "selectCell" id="selectPine" active="false">
             <Button
                 class="colorSelect"
-                id="colorSelectCyan"
-                text="Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
+                id="colorSelectPine"
+                text="Pine"
+                colors="#036F4F80|#036F4FFF|#036F4F80|#036F4F80"
             ></Button>
         </Cell>
         <Cell class= "selectCell" id="selectMint" active="false">
@@ -321,25 +305,41 @@
                 class="colorSelect"
                 id="colorSelectMint"
                 text="Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
+                colors="#B4FDC080|#B4FDC0FF|#B4FDC080|#B4FDC080"
+            ></Button>
+        </Cell>
+        <Cell class= "selectCell" id="selectTan" active="false">
+            <Button
+                class="colorSelect"
+                id="colorSelectTan"
+                text="Tan"
+                colors="#CDAB8080|#CDAB80FF|#CDAB8080|#CDAB8080"
+            ></Button>
+        </Cell>
+        <Cell class= "selectCell" id="selectSky" active="false">
+            <Button
+                class="colorSelect"
+                id="colorSelectSky"
+                text="Sky"
+                colors="#4BD2FF80|#4BD2FFFF|#4BD2FF80|#4BD2FF80"
             ></Button>
         </Cell>
     </Row>
 	<Row>
-		<Cell class= "selectCell" id="selectLime" active="false">
+		<Cell class= "selectCell" id="selectPlum" active="false">
 			<Button
 				class="colorSelect"
-                id="colorSelectLime"
-				text="Lime"
-				colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
+                id="colorSelectPlum"
+				text="Plum"
+				colors="#99538080|#995380FF|#99538080|#99538080"
 			></Button>
 		</Cell>
-		<Cell class= "selectCell" id="selectPeach" active="false">
+		<Cell class= "selectCell" id="selectLavender" active="false">
 			<Button
 				class="colorSelect"
-                id="colorSelectPeach"
-				text="Peach"
-				colors="#F1D4A280|#F1D4A2FF|#F1D4A280|#F1D4A280"
+                id="colorSelectLavender"
+				text="Lavender"
+				colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
 			></Button>
 		</Cell>
 		<Cell class= "selectCell" id="selectCoral" active="false">
@@ -378,7 +378,7 @@
 	width="150"
     rectAlignment="LowerCenter"
     offsetXY="-325 0"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     >
     Publicly Claim
 </Text>
@@ -391,7 +391,7 @@
 	offsetXY="-325 7"
 	childAlignment="MiddleCenter"
 	spacing="5"
-	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     active="true"
     >
     <Text class="outline" id="decalFiller1" color="#FFFFFF" fontSize="20"></Text>
@@ -439,7 +439,7 @@
 	offsetXY="-325 7"
 	childAlignment="MiddleCenter"
     spacing="5"
-	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     active="false"
     >
     <Text class="outline" id="decalFiller2" color="#FFFFFF" fontSize="20"></Text>
@@ -490,7 +490,7 @@
 	offsetXY="-325 7"
 	childAlignment="MiddleCenter"
 	spacing="5"
-	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     active="false"
     >
     <Text class="outline" id="decalFiller3" color="#FFFFFF" fontSize="20"></Text>
@@ -541,7 +541,7 @@
 	offsetXY="-325 7"
 	childAlignment="MiddleCenter"
     spacing="5"
-	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+	visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     active="false"
     >
     <Text class="outline" id="decalFiller4" color="#FFFFFF" fontSize="20"></Text>
@@ -642,309 +642,6 @@
 </VerticalLayout>
 
 <TableLayout
-	id="sitTable11"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-    columnWidths="90 90 90 90 90"
-	>
-    <Row></Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit111"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
-</TableLayout>
-
-<TableLayout
-	id="sitTable12"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-    columnWidths="90 90 90 90 90"
-	>
-    <Row></Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit121"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit122"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
-</TableLayout>
-
-<TableLayout
-	id="sitTable13"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-    columnWidths="90 90 90 90 90"
-	>
-    <Row></Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit131"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit132"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit133"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
-</TableLayout>
-
-<TableLayout
-	id="sitTable14"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-    columnWidths="90 90 90 90 90"
-	>
-    <Row></Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit141"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit142"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit143"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit144"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-    </Row>
-</TableLayout>
-<TableLayout
-	id="sitTable15"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-	>
-    <Row>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit151"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit152"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit153"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit154"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit155"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
-                >
-            </Button>
-        </Cell>
-    </Row>
-</TableLayout>
-
-<TableLayout
-	id="sitTable16"
-	cellSpacing="0"
-	height="100"
-    width="450"
-    rectAlignment="LowerRight"
-    visibility="Grey"
-    offsetXY="-100 7"
-    active="false"
-	>
-    <Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit166"
-                class="sitButton"
-                text="Sit in Lime"
-                colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
-	<Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit161"
-                class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit162"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit163"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit164"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit165"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
-                >
-            </Button>
-        </Cell>
-    </Row>
-</TableLayout>
-
-<TableLayout
 	id="sitTable17"
 	cellSpacing="0"
 	height="100"
@@ -953,76 +650,22 @@
     visibility="Grey"
     offsetXY="-100 7"
     active="false"
+    columnWidths="90 90 90 90 90"
 	>
-    <Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit176"
-                class="sitButton"
-                text="Sit in Lime"
-                colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit177"
-                class="sitButton"
-                text="Sit in Peach"
-                colors="#F1D4A280|#F1D4A2FF|#F1D4A280|#F1D4A280"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
+    <Row></Row>
 	<Row>
         <Cell dontUseTableCellBackground="true">
             <Button
         		id="sit171"
                 class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit172"
-        		class="sitButton"
         		text="Sit in Lavender"
                 colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
                 >
             </Button>
         </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit173"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit174"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit175"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
-                >
-            </Button>
-        </Cell>
+        <Cell active="false"></Cell>
+        <Cell active="false"></Cell>
+        <Cell active="false"></Cell>
     </Row>
 </TableLayout>
 
@@ -1035,52 +678,14 @@
     visibility="Grey"
     offsetXY="-100 7"
     active="false"
+    columnWidths="90 90 90 90 90"
 	>
-    <Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit186"
-                class="sitButton"
-                text="Sit in Lime"
-                colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit187"
-                class="sitButton"
-                text="Sit in Peach"
-                colors="#F1D4A280|#F1D4A2FF|#F1D4A280|#F1D4A280"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit188"
-                class="sitButton"
-                text="Sit in Coral"
-                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false"></Cell>
-        <Cell active="false"></Cell>
-    </Row>
+    <Row></Row>
 	<Row>
         <Cell dontUseTableCellBackground="true">
             <Button
         		id="sit181"
                 class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit182"
-        		class="sitButton"
         		text="Sit in Lavender"
                 colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
                 >
@@ -1088,31 +693,15 @@
         </Cell>
         <Cell dontUseTableCellBackground="true">
             <Button
-        		id="sit183"
+        		id="sit182"
         		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
+        		text="Sit in Coral"
+                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
                 >
             </Button>
         </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit184"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit185"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
-                >
-            </Button>
-        </Cell>
+        <Cell active="false"></Cell>
+        <Cell active="false"></Cell>
     </Row>
 </TableLayout>
 
@@ -1125,62 +714,25 @@
     visibility="Grey"
     offsetXY="-100 7"
     active="false"
+    columnWidths="90 90 90 90 90"
 	>
-    <Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit196"
-                class="sitButton"
-                text="Sit in Lime"
-                colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit197"
-                class="sitButton"
-                text="Sit in Peach"
-                colors="#F1D4A280|#F1D4A2FF|#F1D4A280|#F1D4A280"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit198"
-                class="sitButton"
-                text="Sit in Coral"
-                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit199"
-                class="sitButton"
-                text="Sit in Maroon"
-                colors="#80000080|#800000FF|#80000080|#80000080"
-                >
-            </Button>
-        </Cell>
-        <Cell active="false" ></Cell>
-    </Row>
+    <Row></Row>
 	<Row>
         <Cell dontUseTableCellBackground="true">
             <Button
-        		id="sit191"
+            id="sit191"
                 class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
+            text="Sit in Lavender"
+                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
                 >
             </Button>
         </Cell>
         <Cell dontUseTableCellBackground="true">
             <Button
-        		id="sit192"
-        		class="sitButton"
-        		text="Sit in Lavender"
-                colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
+            id="sit192"
+            class="sitButton"
+            text="Sit in Coral"
+                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
                 >
             </Button>
         </Cell>
@@ -1188,29 +740,12 @@
             <Button
         		id="sit193"
         		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
+        		text="Sit in Maroon"
+                colors="#80000080|#800000FF|#80000080|#80000080"
                 >
             </Button>
         </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit194"
-        		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit195"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
-                >
-            </Button>
-        </Cell>
+        <Cell active="false"></Cell>
     </Row>
 </TableLayout>
 
@@ -1223,79 +758,34 @@
     visibility="Grey"
     offsetXY="-100 7"
     active="false"
+    columnWidths="90 90 90 90 90"
 	>
-    <Row>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit206"
-                class="sitButton"
-                text="Sit in Lime"
-                colors="#B8F16180|#B8F161FF|#B8F16180|#B8F16180"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit207"
-                class="sitButton"
-                text="Sit in Peach"
-                colors="#F1D4A280|#F1D4A2FF|#F1D4A280|#F1D4A280"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit208"
-                class="sitButton"
-                text="Sit in Coral"
-                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit209"
-                class="sitButton"
-                text="Sit in Maroon"
-                colors="#80000080|#800000FF|#80000080|#80000080"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-                id="sit2010"
-                class="sitButton"
-                text="Sit in Silver"
-                colors="#BEBEBE80|#BEBEBEFF|#BEBEBE80|#BEBEBE80"
-                >
-            </Button>
-        </Cell>
-    </Row>
+    <Row></Row>
 	<Row>
         <Cell dontUseTableCellBackground="true">
             <Button
-        		id="sit201"
+            id="sit201"
                 class="sitButton"
-        		text="Sit in Magenta"
-                colors="#FF007F80|#FF007FFF|#FF007F80|#FF007F80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit202"
-        		class="sitButton"
-        		text="Sit in Lavender"
+            text="Sit in Lavender"
                 colors="#967BB680|#967BB6FF|#967BB680|#967BB680"
                 >
             </Button>
         </Cell>
         <Cell dontUseTableCellBackground="true">
             <Button
-        		id="sit203"
-        		class="sitButton"
-        		text="Sit in Navy"
-                colors="#00008080|#000080FF|#00008080|#00008080"
+            id="sit202"
+            class="sitButton"
+            text="Sit in Coral"
+                colors="#E29A8A80|#E29A8AFF|#E29A8A80|#E29A8A80"
+                >
+            </Button>
+        </Cell>
+        <Cell dontUseTableCellBackground="true">
+            <Button
+            id="sit203"
+            class="sitButton"
+            text="Sit in Maroon"
+                colors="#80000080|#800000FF|#80000080|#80000080"
                 >
             </Button>
         </Cell>
@@ -1303,22 +793,14 @@
             <Button
         		id="sit204"
         		class="sitButton"
-        		text="Sit in Cyan"
-                colors="#49D5FD80|#49D5FDFF|#49D5FD80|#49D5FD80"
-                >
-            </Button>
-        </Cell>
-        <Cell dontUseTableCellBackground="true">
-            <Button
-        		id="sit205"
-        		class="sitButton"
-        		text="Sit in Mint"
-                colors="#89C38180|#89C381FF|#89C38180|#89C38180"
+        		text="Sit in Silver"
+                colors="#BEBEBE80|#BEBEBEFF|#BEBEBE80|#BEBEBE80"
                 >
             </Button>
         </Cell>
     </Row>
 </TableLayout>
+
 
 <HorizontalLayout
 	id="teamMenu"
@@ -1328,7 +810,7 @@
 	rectAlignment="LowerCenter"
 	childAlignment="MiddleCenter"
 	spacing="0"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
 	>
 	<Image
 		id="Clubs"
@@ -1411,7 +893,7 @@
 	rectAlignment="LowerCenter"
     fontSize="15"
     offsetXY="325 7"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
 ></Button>
 
 <Button
@@ -1707,7 +1189,7 @@
 <TableLayout
     id="whisperUI11"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1729,7 +1211,7 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
+            <Option>Navy</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1752,7 +1234,7 @@
 <TableLayout
     id="whisperUI12"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1774,8 +1256,8 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
+            <Option>Navy</Option>
+            <Option>Pine</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1798,7 +1280,7 @@
 <TableLayout
     id="whisperUI13"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1820,9 +1302,9 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
+            <Option>Pine</Option>
+            <Option>Mint</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1845,7 +1327,7 @@
 <TableLayout
     id="whisperUI14"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1867,10 +1349,10 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
+            <Option>Mint</Option>
+            <Option>Tan</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1893,7 +1375,7 @@
 <TableLayout
     id="whisperUI15"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1915,11 +1397,11 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1942,7 +1424,7 @@
 <TableLayout
     id="whisperUI16"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -1964,12 +1446,12 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -1992,7 +1474,7 @@
 <TableLayout
     id="whisperUI17"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -2014,13 +1496,12 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2043,7 +1524,7 @@
 <TableLayout
     id="whisperUI18"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -2065,13 +1546,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             </Dropdown>
         </Cell>
@@ -2095,7 +1576,7 @@
 <TableLayout
     id="whisperUI19"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -2117,13 +1598,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             <Option>Maroon</Option>
             </Dropdown>
@@ -2148,7 +1629,7 @@
 <TableLayout
     id="whisperUI20"
     class="whisperTableLayout"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Grey"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Grey"
     >
     <Row preferredHeight="30">
         <Cell
@@ -2170,13 +1651,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             <Option>Maroon</Option>
             <Option>Silver</Option>
@@ -2466,7 +1947,7 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
+            <Option>Navy</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2510,8 +1991,8 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
+            <Option>Navy</Option>
+            <Option>Pine</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2555,9 +2036,9 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
+            <Option>Pine</Option>
+            <Option>Mint</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2601,10 +2082,10 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
+            <Option>Mint</Option>
+            <Option>Tan</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2648,11 +2129,11 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2696,12 +2177,12 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2745,13 +2226,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             </Dropdown>
         </Cell>
         <Cell
@@ -2795,13 +2276,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             </Dropdown>
         </Cell>
@@ -2846,13 +2327,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             <Option>Maroon</Option>
             </Dropdown>
@@ -2898,13 +2379,13 @@
             <Option>Blue</Option>
             <Option>Purple</Option>
             <Option>Pink</Option>
-            <Option>Magenta</Option>
-            <Option>Lavender</Option>
             <Option>Navy</Option>
-            <Option>Cyan</Option>
+            <Option>Pine</Option>
             <Option>Mint</Option>
-            <Option>Lime</Option>
-            <Option>Peach</Option>
+            <Option>Tan</Option>
+            <Option>Sky</Option>
+            <Option>Plum</Option>
+            <Option>Lavender</Option>
             <Option>Coral</Option>
             <Option>Maroon</Option>
             <Option>Silver</Option>
@@ -2934,7 +2415,7 @@
     lineType="MultiLineNewLine"
     colors="#66666680|#666666FF|#66666680|#66666680"
     textColor="#FFFFFF"
-    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink"
+    visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum"
     height="100"
     width="250"
     rectAlignment="LowerCenter"
@@ -2959,7 +2440,7 @@
         colors="#66666680|#666666FF|#66666680|#66666680"
         textColor="#FFFFFF"
         fontSize="11"
-        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Black"
+        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Black"
         active="true"
         >
     </Button>
@@ -2971,7 +2452,7 @@
         width="63"
         colors="#66666680|#666666FF|#66666680|#66666680"
         textColor="#FFFFFF"
-        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Black"
+        visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum|Black"
         >
     </Button>
 </HorizontalLayout>
@@ -3009,6 +2490,24 @@
 <HorizontalLayout id="charSheetLayoutTBPink" class="charSheetLayout" visibility="Pink">
     <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
 </HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBNavy" class="charSheetLayout" visibility="Navy">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBPine" class="charSheetLayout" visibility="Pine">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBMint" class="charSheetLayout" visibility="Mint">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBTan" class="charSheetLayout" visibility="Tan">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBSky" class="charSheetLayout" visibility="Sky">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBPlum" class="charSheetLayout" visibility="Plum">
+    <Image id="charSheetTB" class="charSheet" image="CharsTB"></Image>
+</HorizontalLayout>
 
 <HorizontalLayout id="charSheetLayoutBMBlack" class="charSheetLayout" visibility="Black">
     <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
@@ -3041,6 +2540,24 @@
     <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
 </HorizontalLayout>
 <HorizontalLayout id="charSheetLayoutBMPink" class="charSheetLayout" visibility="Pink">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMNavy" class="charSheetLayout" visibility="Navy">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMPine" class="charSheetLayout" visibility="Pine">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMMint" class="charSheetLayout" visibility="Mint">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMTan" class="charSheetLayout" visibility="Tan">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMSky" class="charSheetLayout" visibility="Sky">
+    <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutBMPlum" class="charSheetLayout" visibility="Plum">
     <Image id="charSheetBM" class="charSheet" image="CharsBM"></Image>
 </HorizontalLayout>
 
@@ -3077,6 +2594,24 @@
 <HorizontalLayout id="charSheetLayoutSVPink" class="charSheetLayout" visibility="Pink">
     <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
 </HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBNavy" class="charSheetLayout" visibility="Navy">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutSVPine" class="charSheetLayout" visibility="Pine">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutSVMint" class="charSheetLayout" visibility="Mint">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutSVTan" class="charSheetLayout" visibility="Tan">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutSVSky" class="charSheetLayout" visibility="Sky">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutSVPlum" class="charSheetLayout" visibility="Plum">
+    <Image id="charSheetSV" class="charSheet" image="CharsSV"></Image>
+</HorizontalLayout>
 
 <HorizontalLayout id="charSheetLayoutCUBlack" class="charSheetLayout" visibility="Black">
     <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
@@ -3109,5 +2644,23 @@
     <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
 </HorizontalLayout>
 <HorizontalLayout id="charSheetLayoutCUPink" class="charSheetLayout" visibility="Pink">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutTBNavy" class="charSheetLayout" visibility="Navy">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutCUPine" class="charSheetLayout" visibility="Pine">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutCUMint" class="charSheetLayout" visibility="Mint">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutCUTan" class="charSheetLayout" visibility="Tan">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutCUSky" class="charSheetLayout" visibility="Sky">
+    <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
+</HorizontalLayout>
+<HorizontalLayout id="charSheetLayoutCUPlum" class="charSheetLayout" visibility="Plum">
     <Image id="charSheetCU" class="charSheet" image="CharsCU"></Image>
 </HorizontalLayout>

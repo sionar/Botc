@@ -279,7 +279,7 @@ function setNightOrder(night)
     end
     for k1,v1 in pairs(orderRef) do
         for k2,v2 in pairs(living) do
-            if v2.char == v1 and v2.char ~= 'Ravenkeeper' and v2.char ~= 'Sage' and v2.char ~= 'Barber' and v2.char ~= 'Hatter' and v2.char ~= 'Banshee' and v2.char ~= 'Choirboy' and v2.char ~= 'Cartographer'then
+            if v2.char == v1 and v2.char ~= 'Ravenkeeper' and v2.char ~= 'Sage' and v2.char ~= 'Barber' and v2.char ~= 'Hatter' and v2.char ~= 'Choirboy' and v2.char ~= 'Cartographer'then
                 if v2.alive and (CHARACTERS[v2.char].Ability == false or (CHARACTERS[v2.char].Ability == true and v2.used == false)) then
                     if v2.char == 'Lunatic' and night == 'first' then
                         table.insert(order, 1, {char = 'Lunatic InfoA', color = v2.color})
@@ -324,8 +324,6 @@ function setNightOrder(night)
                         table.insert(order, {char = 'Yaggababble Info', color = v2.color})
                     elseif v2.char == 'Kazali' and night == 'first' then
                         table.insert(order, {char = 'Kazali Info', color = v2.color})
-                    elseif v2.char == 'Lord of Typhon' and night == 'first' then
-                        table.insert(order, {char = 'Lord of Typhon Info', color = v2.color})
                     elseif CHARACTERS[v2.char].Response == true then
                         table.insert(order, v2)
                         table.insert(order, {char = v2.char .. '2', color = v2.color})
@@ -489,7 +487,7 @@ function alive(clickedObject, playerColor, i)
     local entry = {color = living[i].color, char = living[i].char}
     living[i].alive = not living[i].alive
 
-    if not living[i].alive and (entry.char == 'Ravenkeeper' or entry.char == 'Sage' or entry.char == 'Barber' or entry.char == 'Hatter' or entry.char == 'Banshee' or entry.char == 'King' or entry.char == 'Cartographer') then
+    if not living[i].alive and (entry.char == 'Ravenkeeper' or entry.char == 'Sage' or entry.char == 'Barber' or entry.char == 'Hatter' or entry.char == 'King' or entry.char == 'Cartographer') then
         if orderRef ~= nil then
             orderIndex = getKey(orderRef, entry.char)
             if orderIndex == nil then
@@ -530,7 +528,7 @@ function alive(clickedObject, playerColor, i)
         table.insert(order, 1, {char = 'Evil Info', color = 'White'})
     elseif not living[i].alive then
         removeCharFromOrder(living[i].char, living[i].color)
-    elseif living[i].alive and (entry.char == 'Ravenkeeper' or entry.char == 'Sage' or entry.char == 'Barber' or entry.char == 'Hatter' or entry.char == 'Banshee' or entry.char == 'Cartographer') then
+    elseif living[i].alive and (entry.char == 'Ravenkeeper' or entry.char == 'Sage' or entry.char == 'Barber' or entry.char == 'Hatter' or entry.char == 'Cartographer') then
         removeCharFromOrder(living[i].char, living[i].color)
     elseif living[i].alive then
         addCharToOrder(living[i].char, living[i].color)
@@ -1158,7 +1156,7 @@ function addChar(clickedObject, playerColor)
         generateEvilMsgs()
     end
 
-    if char == 'Ravenkeeper' or char == 'Sage' or char == 'Barber' or char == 'Hatter' or char == 'Banshee' then
+    if char == 'Ravenkeeper' or char == 'Sage' or char == 'Barber' or char == 'Hatter' then
         refreshUI()
         return
     end

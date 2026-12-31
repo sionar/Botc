@@ -784,7 +784,7 @@ DECAL_URLS =
     ['Godfather'] = 'http://cloud-3.steamusercontent.com/ugc/787490775085629334/AC6E847B255E2DBCD0F76F802DB89BC25811B7D7/',
     ['Hatter'] = 'https://steamusercontent-a.akamaihd.net/ugc/16721923069010169026/BD11637B07A053EF5EA411891F40F126AD915F79/',
     ['Hermit'] = 'https://steamusercontent-a.akamaihd.net/ugc/16019147944066154011/F0B1979DA1CB3FED845281D7160B220E36F3768D/',
-    ['Kazali'] = 'https://steamusercontent-a.akamaihd.net/ugc/9749625210160180785/FCC3007DA42A18CB5471C615EBB860AC24BDAC2D/',
+    ['Kazali'] = 'https://steamusercontent-a.akamaihd.net/ugc/12859699312359787435/07893971B594F5BAB088C98F27F6A0A185AD1435/',
     ['Lord of Typhon'] = 'https://steamusercontent-a.akamaihd.net/ugc/14504726467753026056/B9496EB78E5C1F5676CFD60CC9A6692361C58F87/',
     ['Ogre'] = 'https://steamusercontent-a.akamaihd.net/ugc/10583758210020329168/12EE7D8EDC8EDDD3B9DEE88F058504FEB425219E/',
     ['Summoner'] = 'https://steamusercontent-a.akamaihd.net/ugc/13006047852021473490/D4202F627011BD4B66D4A074F6582707946F5B7B/',
@@ -1180,8 +1180,8 @@ REMINDER_TOKENS = {
         {num = 1, url = 'http://cloud-3.steamusercontent.com/ugc/1638738285982082000/609F9CA4815C232A674A1D2BCF5C9D1597CA5169/'},
     },
     ['Acrobat'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/11833649088396281712/32FE9F370899A770E52A3E1D7A15CBE2C4E09092/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13416944811844215763/530E4E2C94F17A6AD28D9C427BABA09BB3179B84/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17974682486311095155/2B0B550BA309B53CD96D568E4FF0BC11B560BC37/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/16848252630179237618/6085C8411B02A341E627095A7C7AD42A5D58B3F5/'},
     },
     ['Leviathan'] = {
         {num = 1, url = 'http://cloud-3.steamusercontent.com/ugc/1025073792546136353/3DB89DD753DA8A3C2A14C975C510681B1BAD2D57/'},
@@ -1470,48 +1470,48 @@ REMINDER_TOKENS = {
         {num = 1, url = 'http://cloud-3.steamusercontent.com/ugc/778486750207391246/8DA84F0044D989E9E5857B067A5A6849427A8050/'},
     },
     ['Banshee'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/15606469111888887146/49123B2E2F911EFF99089E68AB86BB23EF82DB87/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/10590326402028685707/704C4A2334095AA046E6D418C54602C32C20959E/'},
     },
     ['Hatter'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17832926142734150604/52A62224F60CA3CE80D518541AEA5ADCCB9A497B/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14367034144419303004/67D3A766E3BCA3AFD4982287FC2B6A82BADED1BD/'},
     },
     ['Hermit'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17670879710203484012/20A8A32DE4067B67ABE690E924A68824DC8B7B80/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/15210164370014039010/24E1DB8369564C461DFBEBF12E409623A33782E8/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/10750576434691374189/DD9096E827A55730D1268EAFA5499A6848773B78/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14644897614943649019/B5C115B3C31E65AC6466A8CB518C8081E3D7D1E6/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13795404549041684592/1B38617E38C7299C644C1628288E1632CBBA3057/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/9281624738365524853/0478BBC361F04C63F8A65AEE472BBD334231F9F5/'},
     },
     ['Kazali'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/16684183868978349114/F20CFC6F7559E99DC3C2C48C82C36A23D82D02BD/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14309065095991536664/873C63EEDCD1A67B078D053CAE01E00FC09C881D/'},
     },
     ['Lord of Typhon'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14060904066757979291/10B770CCA74276751313D0C270E75E5EF79EC1CC/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17789147108695304711/C753B6EB4CFC833A0644406BAD1DEFFEF6A92A34/'},
     },
     ['Ogre'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13534533196423676762/DB80E31384918C71CADD96302271472D2F8C8E96/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/12150796694537861945/B3C46B23BC8B58850690A69CA60BAEBFB5CD013C/'},
     },
     ['Riot'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14439370414529544302/E4C65E3D3B473C3129A5C54B029213B89CB0F8F5/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/11703202677896624907/091535AD5AAA28D3C2E777240DD2BC771F799983/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14702347114881248399/525ECDDC71F07947E7D194BD651C49B4AEE9C107/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13433384179590459716/EDBE0B552F962BE25630BBB1EED06B49A560B844/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14328093337804564802/259BC86EF4E3F1952592DF660A666485EFE2D610/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/16809397635979472151/4E67A29D00B886F89BCAE7260B44B34700EE6646/'},
     },
     ['Summoner'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/11444183937357730499/CE428493C0D2BA640605A3B40BD7253A675E8CE9/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/14762176320201909431/FBDAA4621E1CAA1DC680525DD25D336E727936C2/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/15561871575545741119/BA91964AC420579C0D44AEC9F0D63CE880943356/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13947066647983626369/04270CA4AE2439194E9339175BCBEC3FDB1AEDD7/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/11736200429258965477/36626EA8D2A158E7E577BADCF05FC0589C4DE781/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13458799466843424719/FDF96DE2EB82368486052A15B9D569CD0C183D7B/'},
     },
     ['Village Idiot'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17581436083005415532/AE0DF73BD9B8650236EF3C5084A156757D59968B/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/17837861170153864559/F3E806C3C51CB8E93F5A0370E91435419EF84857/'},
     },
     ['Wizard'] = {
-        {num = 2, url = 'https://steamusercontent-a.akamaihd.net/ugc/9325912061938504920/F236C07130719855A675161AAC2A37ADD7C7FCF4/'},
+        {num = 2, url = 'https://steamusercontent-a.akamaihd.net/ugc/16174940832436234495/9B6B95663558D93F10F31D2E22456F0E355BD79F/'},
     },
     ['Xaan'] = {
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/10875907661107145226/413FC1905D0DD8A08565672D4E59581997AA8CC4/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/16196513529979716780/50709E2C24AEA8B748CA86EC78D40E52330E74FF/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/12634087626444122775/8926814C770737727183D60074585BA67B9287F8/'},
-        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/15672046390391422263/3D9849C102F9E62882918B44C5C21DD983F65B17/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/13542585539298204375/DBFA2CC16B689D5A6ADAF38094C60EF52480ACC9/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/15861463738913060017/1161CA1000A6CA2D014BC93810E2183AE1016C35/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/11865668520875684685/9320EA05C82D0CBC666577C9784A7BED8F4E1632/'},
+        {num = 1, url = 'https://steamusercontent-a.akamaihd.net/ugc/9877149363459352146/740C2C78CB805796542F113E61CB02F926803A44/'},
     },
     ['Yaggababble'] = {
-        {num = 3, url = 'https://steamusercontent-a.akamaihd.net/ugc/13653291543276546789/DED6BC0584C8BFF2CC27B4974406ACD0A4C7E010/'},
+        {num = 3, url = 'https://steamusercontent-a.akamaihd.net/ugc/12974637185995403275/412173D985C4F7C603F36769E99AF169235D7C85/'},
     },
 }

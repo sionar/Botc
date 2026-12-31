@@ -517,6 +517,14 @@ function alive(clickedObject, playerColor, i)
                 removeCharFromOrder(living[i].char, living[i].color)
                 orderPos = orderPos - 1
             end
+            if entry.char == 'Hatter' then
+                -- Minions choose too. The Demon's step is inserted above these.
+                for j = #living, 1, -1 do
+                    if CHARACTERS[living[j].char].Type == 'Minion' then
+                        table.insert(order, orderPos, {color = living[j].color, char = 'Hatter'})
+                    end
+                end
+            end
             if entry.color ~= nil then
                 table.insert(order, orderPos, {color = entry.color, char = entry.char})
             end
